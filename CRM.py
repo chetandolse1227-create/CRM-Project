@@ -79,3 +79,4 @@ while True:
 
     else:
         print("Invalid Choice")
+        print("Thank you shona")
